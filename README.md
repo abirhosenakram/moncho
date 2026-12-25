@@ -1,19 +1,10 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="moncho logo" width="140">
+<img src="assets/banner.svg" alt="moncho: your free open source IPTV" width="400">
 
-# moncho
+<br><br>
 
-**A fast, mobile-first web player for IPTV (M3U) playlists with HLS support**
-
-<a href="https://github.com/abirhosenakram/moncho/releases/latest">
-  <img src="https://img.shields.io/badge/Get_the_APK-C93029?style=for-the-badge&logo=android&logoColor=white" alt="Get the APK" height="48">
-</a>
-
-![License](https://img.shields.io/badge/license-GPL--3.0-blue?style=for-the-badge)
-![Python](https://img.shields.io/badge/python-3-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HLS](https://img.shields.io/badge/HLS-hls.js-ff6f00?style=for-the-badge)
-![Build](https://img.shields.io/badge/build-zero-success?style=for-the-badge)
+<a href="https://github.com/abirhosenakram/moncho/releases/latest/download/moncho.apk"><img src="https://img.shields.io/badge/Download_Android_App-C93029?style=for-the-badge&logo=android&logoColor=white" alt="Download Android app" height="60"></a>
 
 [Features](#-features) • [Quick Start](#-quick-start) • [How It Works](#-how-it-works) • [API](#-api)
 
