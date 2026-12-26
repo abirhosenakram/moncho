@@ -25,7 +25,7 @@
 
 ```bash
 git clone https://github.com/abirhosenakram/moncho.git
-cd moncho
+cd moncho/web
 python3 server.py
 ```
 
