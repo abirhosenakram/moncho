@@ -1,1 +1,4 @@
-{ "version": 1, "notes": "Default" }
+{
+  "version": 2,
+  "notes": "• New look and tab dock\n• Add single channels or playlist files\n• Smoother scrolling and bug fixes"
+}
